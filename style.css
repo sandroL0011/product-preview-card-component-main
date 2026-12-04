@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 14px;
+}
+
+.page {
+    display: flex;
+    width: 96%;
+    max-width: 600px;
+    margin: clamp(16px, 22svh, 175px) auto;
+    overflow: hidden;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+
+@media (max-width: 624px) {
+    .page {
+        flex-direction: column;
+        width: 94%;
+        max-width: 350px;
+    }
+}
+
+.page > figure,
+.page-text {
+    width: 50%;
+    min-width: 0;
+}
+
+@media (max-width: 624px) {
+    .page > figure,
+    .page-text {
+        width: 100%;
+    }
+}
+
+.page > figure > img {
+    display: block;
+    width: 100%;
+}
+
+.page-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px;
+    color: hsl(228, 12%, 48%);
+}
+
+.page-text > h2 {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.page-text > h1,
+.discounted {
+    font-family: Fraunces, Georgia, serif;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.page-text > h1 {
+    color: hsl(212, 21%, 14%);
+    line-height: 1;
+}
+
+.page-text > p {
+    line-height: 23px;
+}
+
+@media (max-width: 624px) {
+    .page-text > p {
+        line-height: 22px;
+    }
+}
+
+.price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 18px;
+}
+
+.discounted {
+    color: hsl(158, 36%, 37%);
+    line-height: 38px;
+}
+
+@media (max-width: 624px) {
+    .discounted {
+        line-height: 32px;
+    }
+}
+
+.original {
+    font-size: 13px;
+    text-decoration: line-through;
+}
+
+.page-text > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 12px;
+    border-radius: 8px;
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    font-weight: 700;
+    line-height: 18px;
+    text-decoration: none;
+}
+
+.page-text > a::before {
+    width: 15px;
+    padding-block: 8px;
+    background-color: currentColor;
+    content: '';
+}
+
+.page-text > a:hover {
+    background-color: hsl(158, 42%, 18%);
+}
